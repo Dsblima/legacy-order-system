@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "legacy-order-system"
+version = "0.1.0"
+description = "Legacy demo repository for GitHub Spec Kit"
+authors = ["Demo"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = "^0.30.0"
+sqlalchemy = "^2.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
